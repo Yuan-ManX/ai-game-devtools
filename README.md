@@ -476,6 +476,7 @@ The ultimate resource hub for AI-powered game development tools. Discover cuttin
 | [Unity ML Stable Diffusion](https://github.com/keijiro/UnityMLStableDiffusion)                 | Core ML Stable Diffusion on Unity.                                                                                                                                                    |           |     Unity     |   Image   |
 | [USO](https://github.com/bytedance/USO)                                                        | USO: Unified Style and Subject-Driven Generation via Disentangled and Reward Learning.                                          |[arXiv](https://arxiv.org/abs/2508.18966)  |              |   Image   |
 | [Vispunk Visions](https://vispunk.com/image)                                                   | Text-to-Image generation platform.                                                                                                                                                    |           |              |   Image   |
+| [RBXGFX](https://rbxgfx.com)                                                                   | AI generator for Roblox game thumbnails (1920x1080) and circular-safe icons (512x512), plus free browser-based safe-zone checkers and a CC0 10-icon gamepass pack.                   |           |    Roblox    |   Image   |
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
 
