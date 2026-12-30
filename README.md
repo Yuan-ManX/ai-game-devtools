@@ -187,6 +187,7 @@ The ultimate resource hub for AI-powered game development tools. Discover cuttin
 | [Godot-MCP](https://github.com/IvanMurzak/Godot-MCP) | Open-source MCP server connecting AI agents to the Godot Editor and runtime (Godot 4.x, C#). |  | Godot | Tool |
 | [Unreal-MCP](https://github.com/IvanMurzak/Unreal-MCP) | Open-source MCP server connecting AI agents to Unreal Engine 5.7, editor and runtime (C++ plugin + .NET sidecar). |  | Unreal Engine | Tool |
 | [GameDev-MCP-Server](https://github.com/IvanMurzak/GameDev-MCP-Server) | Open-source, engine-agnostic MCP server shared by Unity-MCP, Godot-MCP, and Unreal-MCP. |  | Unity/Godot/Unreal Engine | Tool |
+| [Gamelooks](https://gamelooks.dev) | Reference library of 5,867 published games (interface, characters, maps, light, color) and 64 Three.js effects with code, for people and coding agents. Hosted MCP server. Partly free, Pro for the rest. |  | Three.js | Tool |
 | [MCP-Plugin-dotnet](https://github.com/IvanMurzak/MCP-Plugin-dotnet) | Open-source .NET library/SDK that turns any .NET application into an MCP server. |  |  | Tool |
 | [ReflectorNet](https://github.com/IvanMurzak/ReflectorNet) | Open-source .NET reflection toolkit for AI-driven scenarios. |  |  | Tool |
 
