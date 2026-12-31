@@ -995,6 +995,7 @@ The ultimate resource hub for AI-powered game development tools. Discover cuttin
 
 | Source                                                                                      | Description                                                                                                                                                                                    |  Game Engine  |   Type   |
 | :------------------------------------------------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-----------: | :-------: |
+| [LogBrew](https://logbrew.co)                                                               | Error tracking, crash reporting, logs, traces, and product analytics with Unity and C++ SDKs plus an MCP server for AI coding agents.                                                          |   Unity, C++  | Analytics |
 | [Ludo.ai](https://ludo.ai/)                                                        | Assistant for game research and design.                                                                                                                        |              |  Analytics  |
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
