@@ -519,6 +519,7 @@ The ultimate resource hub for AI-powered game development tools. Discover cuttin
 | Source                                                                                      | Description                                                                                                                                                                                    |   Paper   |  Game Engine  |   Type   |
 | :------------------------------------------------------------------------------------------ | :--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-----------: | :-----------: | :-------: |
 | [AI Shader](https://github.com/keijiro/AIShader)                                               | ChatGPT-powered shader generator for Unity.                                                                                        |                                       |     Unity     |  Shader  |
+| [Lumio Lighting](https://github.com/LumioGames/lumio-lighting)                                | MIT-licensed Three.js / WebGL 2 procedural lighting & shader mood reference with 10 measured JSON presets, interactive live tuning console, offline HTML, and 30 copy-ready AI image/coding/lighting prompts across 4 languages ([Live Demo](https://blog.lumio.games/lighting/)). |                                       |   Three.js    |  Shader  |
 
 <p style="text-align: right;"><a href="#table-of-contents">^ Back to Contents ^</a></p>
 
